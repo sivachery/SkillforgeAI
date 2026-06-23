@@ -1,0 +1,16 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    color: rgb(17 24 39); /* gray-900 */
+  }
+  body {
+    background-color: white;
+    min-height: 100vh;
+  }
+}
